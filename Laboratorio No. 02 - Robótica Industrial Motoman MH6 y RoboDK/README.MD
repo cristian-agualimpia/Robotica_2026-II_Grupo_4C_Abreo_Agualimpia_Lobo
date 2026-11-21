@@ -76,7 +76,13 @@ Para realizar los movimientos manuales del Motoman MH6 se utilizó el teach pend
 9. Para realizar rotaciones, se utilizan los movimientos correspondientes a la orientación alrededor de los ejes X, Y y Z.
 10. El movimiento se detiene al dejar de presionar la tecla correspondiente.
 
+## 4. Manejo de velocidad en movimientos manuales
 
+En la página 44 del manual proporcionado para el curso, se explica cómo controlar la rapidez con la que se mueve el brazo robótico o manipulador. Básicamente, cuando presionamos los botones de avance o retroceso, el robot se va a mover a la velocidad que tengamos configurada en ese instante. Si tenemos dudas de cuál es esa velocidad, solo tenemos que mirar la pantalla de nuestra consola de programación donde siempre nos va a aparecer indicada.   
+
+Para cambiar estas velocidades, usamos principalmente dos botones: uno para ir más rápido y otro para ir más lento. Si presionamos el botón de rápido repetidas veces, la velocidad va a ir subiendo paso a paso desde el nivel más bajo llamado "INCH" (pulgadas), pasando por lento y medio, hasta llegar al nivel rápido. Por el contrario, si usamos el botón de lento, la velocidad va a ir bajando en reversa desde el nivel rápido hasta llegar de nuevo al de "INCH".
+
+Además de esto, el manual nos da un par de notas importantes a tener en cuenta en la parte de abajo. La primera es que si usamos los botones de avance o retroceso normales, el robot se va a mover en la velocidad lenta por defecto, incluso si lo teníamos puesto en el nivel más bajo de "INCH". La segunda nota es que hay un botón especial de alta velocidad que nos permite mover el robot muy rápido, pero este botón solo funciona cuando lo movemos hacia adelante y no nos va a servir de nada si intentamos moverlo hacia atrás. 
 
 
 
